@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطة العمرة الاقتصادية</title>
+<meta name="claude:search" content="مخطط عمرة اقتصادي تفاعلي لمسافر من مصر بتأشيرة سياحية سعودية. تحدد عدد الأيام وأسعار الطيران والفندق والمواصلات فيحسب الميزانية بالريال والجنيه، ويولد جدول يومي، ومعه قائمة تجهيز ومناسك العمرة خطوة بخطوة. Umrah budget planner, itinerary and checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#141a1a);--ink:light-dark(#1c1a17,#ece6da);--soft:light-dark(#5d574d,#a9a294);--card:light-dark(#fff,#1d2525);--line:light-dark(#e2d9c8,#2e3838);--deep:#0f3b3a;--deep2:#174f4d;--acc:#e8553f;--gold:#d9b56c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.25;margin:0 0 .5em}
+h1{font-size:clamp(30px,5vw,48px)}h2{font-size:clamp(22px,3vw,30px)}h3{font-size:18px}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+a{color:inherit}
+.hero{background:var(--deep);color:#f4efe4}
+.hero p{max-width:62ch;color:#d4dcd6;margin:.2em 0 1.2em}
+.hero .lead{font-size:18px;color:#fff}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px;counter-reset:s}
+.stop{background:var(--deep2);border-radius:14px;padding:16px;position:relative}
+.stop b{display:block;font-family:"Noto Kufi Arabic",sans-serif;font-size:19px;color:#fff}
+.stop span{font-size:14px;color:#c7d3cd}
+.stop i{font-style:normal;display:inline-block;background:var(--acc);color:#fff;border-radius:99px;padding:1px 10px;font-size:13px;margin-bottom:6px}
+.stop.mk{background:#f4efe4;color:#1c1a17}.stop.mk b{color:#0f3b3a}.stop.mk span{color:#4b4a44}
+nav.scroll{display:flex;gap:6px;white-space:nowrap;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav.scroll a{text-decoration:none;padding:8px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:15px;flex:none}
+.scroll{overflow-x:auto}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,26px)}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 16px}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--soft)}
+input,select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button{font:inherit;min-height:44px;padding:8px 16px;border-radius:10px;border:0;background:var(--deep);color:#fff;cursor:pointer}
+.total{font-family:"Noto Kufi Arabic",sans-serif;font-size:clamp(32px,5vw,46px);line-height:1.1;color:var(--acc)}
+.sub{color:var(--soft);font-size:14px}
+.bars{display:grid;gap:10px;margin-top:16px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.5em;gap:10px;align-items:center;font-size:15px}
+.bar div{height:14px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar div s{display:block;height:100%;background:var(--deep2);border-radius:99px}
+.bar em{font-style:normal;text-align:left;direction:ltr;font-variant-numeric:tabular-nums}
+.tip{background:light-dark(#fff1ec,#2b1f1c);border-inline-start:0;border-radius:12px;padding:12px 16px;margin-top:14px;font-size:15px}
+.days{display:grid;gap:10px}
+.day{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.day .d{font-family:"Noto Kufi Arabic",sans-serif;font-size:15px;line-height:1.4}
+.day .d small{display:block;color:var(--soft);font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:400}
+.day.key{border-color:var(--acc);border-width:2px}
+.tag{display:inline-block;font-size:13px;padding:1px 10px;border-radius:99px;background:var(--deep);color:#fff;margin-inline-end:6px}
+.tag.m{background:var(--acc)}
+.day p{margin:.2em 0 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+ul.ck{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+ul.ck label{flex-direction:row;align-items:flex-start;gap:10px;color:var(--ink);font-size:16px;min-height:44px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
+ul.ck input{min-height:auto;width:22px;height:22px;margin-top:3px;accent-color:var(--deep);flex:none}
+ol.steps{padding:0;margin:0;list-style:none;display:grid;gap:12px;counter-reset:n}
+ol.steps li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px}
+ol.steps li::before{content:counter(n);width:40px;height:40px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps b{display:block}
+.prog{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 14px}.prog s{display:block;height:100%;background:var(--acc);width:0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:600}
+.dark{background:var(--deep);color:#f4efe4}.dark .card{background:var(--deep2);border-color:#2a6260;color:#f4efe4}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.bar{grid-template-columns:6em minmax(0,1fr) 5.5em}.day{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:no-preference){.bar s,.prog s{transition:width .3s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in">
+<h1>عمرة ٢٨ ديسمبر: أرخص طريق وأوضح خطة</h1>
+<p class="lead">الخلاصة: طلّع التأشيرة السياحية الإلكترونية بالشنجن (من غير شركة سياحة)، احجز طيران اقتصادي رايح جدة وراجع من المدينة، اعمل العمرة أول ليلة، وسكّن بعيد شوية عن الحرم بفلوس أقل.</p>
+<div class="route">
+ <div class="stop"><i>قبل السفر</i><b>القاهرة</b><span>تأشيرة أونلاين + تذكرة + فندق + تطبيق نسك</span></div>
+ <div class="stop"><i>في الطيارة</i><b>الميقات</b><span>تلبس الإحرام قبل محاذاة الجحفة (رابغ)، الطاقم بينبّه</span></div>
+ <div class="stop"><i>الوصول</i><b>جدة</b><span>قطار الحرمين من المطار لمكة حوالي ساعة</span></div>
+ <div class="stop mk"><i>معظم الرحلة</i><b>مكة</b><span>العمرة أول ليلة، وبعدها صلاة وطواف وراحة</span></div>
+ <div class="stop"><i>آخر الرحلة</i><b>المدينة</b><span>زيارة المسجد النبوي والروضة بتصريح نسك، والرجوع من مطارها</span></div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="أقسام الصفحة">
+<a href="#budget">الميزانية</a><a href="#plan">الجدول</a><a href="#visa">التأشيرة</a><a href="#umrah">المناسك</a><a href="#check">التجهيز</a><a href="#save">نصايح التوفير</a>
+</nav>
+
+<section class="band" id="budget">
+<div class="in grid">
+ <div class="card">
+  <h2>احسب رحلتك</h2>
+  <p class="sub">كل الأرقام تقديرية ومبدئية لنهاية ديسمبر. غيّرها بالأسعار اللي هتلاقيها وقت الحجز والحساب هيتعدل لوحده.</p>
+  <div class="f">
+   <label>تاريخ السفر<input type="date" id="start" value="2026-12-28"></label>
+   <label>عدد الأيام<input type="number" id="days" min="4" max="30" value="10"></label>
+   <label>سعر الريال بالجنيه<input type="number" id="rate" step="0.1" value="13.5"></label>
+   <label>الطيران (ذهاب وعودة) بالجنيه<input type="number" id="flight" step="100" value="16000"></label>
+   <label>التأشيرة + التأمين بالريال<input type="number" id="visa" value="500"></label>
+   <label>ليلة مكة (للغرفة) بالريال<input type="number" id="hm" value="220"></label>
+   <label>ليلة المدينة (للغرفة) بالريال<input type="number" id="hd" value="170"></label>
+   <label>عدد اللي هيقسموا الغرفة<select id="share"><option value="1">لوحدي</option><option value="2" selected>اتنين</option><option value="3">تلاتة</option><option value="4">أربعة</option></select></label>
+   <label>من مكة للمدينة<select id="mm"><option value="100">أتوبيس سابتكو (أرخص)</option><option value="200">قطار الحرمين اقتصادي</option></select></label>
+   <label>أكل في اليوم بالريال<input type="number" id="food" value="50"></label>
+  </div>
+ </div>
+ <div class="card">
+  <p class="sub" style="margin:0">التكلفة التقديرية للفرد</p>
+  <div class="total" id="tot">—</div>
+  <div class="sub" id="totS"></div>
+  <div class="bars" id="bars"></div>
+  <div class="tip" id="tip"></div>
+ </div>
+</div>
+</section>
+
+<section class="band" id="plan" style="padding-top:0">
+<div class="in">
+ <h2>جدولك يوم بيوم</h2>
+ <p class="sub" id="split"></p>
+ <div class="days" id="daysList"></div>
+</div>
+</section>
+
+<section class="band dark" id="visa">
+<div class="in cols">
+ <div class="card">
+  <h2>التأشيرة: ميزة الشنجن</h2>
+  <p>كمصري معاه تأشيرة شنجن سارية، تقدر تطلب التأشيرة السياحية السعودية الإلكترونية بنفسك أونلاين، وهي بتسمح بالعمرة في غير موسم الحج. ده أرخص بكتير من برنامج الشركات.</p>
+  <ol class="steps">
+   <li><div><b>اتأكد من الشروط</b>الشنجن لازم تكون سارية <u>واتستخدمت مرة على الأقل</u> (فيها ختم دخول)، والباسبور صالح ٦ شهور بعد تاريخ الرجوع.</div></li>
+   <li><div><b>قدّم من الموقع الرسمي بس</b>visa.visitsaudi.com أو تطبيق Visit Saudi. ارفع صورة الباسبور وصورة الشنجن وصورتك. الرسوم شاملة التأمين حوالي ٥٠٠ ريال (اتأكد من الرقم وقت الدفع).</div></li>
+   <li><div><b>لو الموقع رفضك</b>يبقى خيارك تأشيرة عند الوصول بنفس الشرط، أو تأشيرة عمرة عن طريق شركة. ما تسافرش من غير ما يكون معاك تأشيرة مطبوعة أو تأكيد واضح.</div></li>
+   <li><div><b>قدّم دلوقتي</b>عادةً بتطلع خلال دقايق لأيام، وفاضل أسبوع على السفر.</div></li>
+  </ol>
+ </div>
+ <div class="card">
+  <h2>الحجوزات بالترتيب</h2>
+  <ol class="steps">
+   <li><div><b>التأشيرة الأول</b>ما تدفعش طيران غير مسترد قبل ما تطلع.</div></li>
+   <li><div><b>الطيران</b>قارن رحلات القاهرة وسفنكس وبرج العرب وأسيوط وسوهاج لجدة. شركات زي فلاي ناس وطيران أديل والعربية مصر ونسما غالبًا أرخص. جرّب «رايح جدة راجع من المدينة» وقارنه بذهاب وعودة جدة.</div></li>
+   <li><div><b>الفندق</b>احجز بإلغاء مجاني. في مكة: العزيزية أو الششة أو كدي بأتوبيس/شاتل للحرم. في المدينة: قريب من المسجد النبوي بيبقى معقول السعر.</div></li>
+   <li><div><b>تطبيق نسك</b>نزّله واعمل حساب، واحجز تصريح الروضة الشريفة أول ما تعرف أيام المدينة، وشوف لو مطلوب تصريح عمرة في تاريخك.</div></li>
+  </ol>
+ </div>
+</div>
+</section>
+
+<section class="band" id="umrah">
+<div class="in cols">
+ <div>
+  <h2>العمرة خطوة بخطوة</h2>
+  <ol class="steps">
+   <li><div><b>الإحرام قبل الميقات</b>في البيت أو المطار: اغتسل والبس الإحرام (أو البسه في حمام الطيارة). قبل الميقات بشوية، الطاقم بيعلن: انوِ وقول «لبيك عمرة» وابدأ التلبية. ممنوع العطر وقص الشعر والأظافر بعد النية.</div></li>
+   <li><div><b>من جدة لمكة</b>قطار الحرمين من محطة المطار (صالة ١) لمحطة مكة، وبعدها تاكسي أو أتوبيس مكة للحرم. أو أتوبيس سابتكو أرخص وأبطأ.</div></li>
+   <li><div><b>الطواف</b>٧ أشواط يبدأ كل واحد من الحجر الأسود والكعبة على شمالك. للرجالة: الاضطباع طول الطواف والرمَل في أول ٣.</div></li>
+   <li><div><b>ركعتين خلف المقام</b>ولو زحمة في أي مكان في الحرم، وبعدها اشرب زمزم.</div></li>
+   <li><div><b>السعي</b>٧ أشواط تبدأ بالصفا وتنتهي بالمروة. الدور الأرضي ممكن يزحم، الأدوار الأعلى أهدى.</div></li>
+   <li><div><b>الحلق أو التقصير</b>محلات الحلاقة جنب المروة. للستات قص قدر أنملة. كده خلصت العمرة وتحللت من الإحرام.</div></li>
+  </ol>
+ </div>
+ <div>
+  <h2>المواصلات التقريبية</h2>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>المشوار</th><th>أرخص طريقة</th><th>تقريبًا</th></tr></thead>
+   <tbody>
+    <tr><td>مطار جدة ← مكة</td><td>قطار الحرمين اقتصادي</td><td>٤٠–٧٠ ريال</td></tr>
+    <tr><td>مطار جدة ← مكة</td><td>أتوبيس سابتكو</td><td>أقل، بس أبطأ</td></tr>
+    <tr><td>جوه مكة</td><td>أتوبيس مكة العام / شاتل الفندق</td><td>بضعة ريالات</td></tr>
+    <tr><td>مكة ← المدينة</td><td>أتوبيس سابتكو</td><td>حوالي ١٠٠ ريال</td></tr>
+    <tr><td>مكة ← المدينة</td><td>قطار الحرمين (حوالي ساعتين ونص)</td><td>حوالي ٢٠٠ ريال</td></tr>
+    <tr><td>المدينة ← مطارها</td><td>أتوبيس أو أوبر/كريم</td><td>٢٠–٦٠ ريال</td></tr>
+   </tbody>
+  </table></div>
+  <p class="sub">أسعار تقريبية ممكن تتغير، وأسعار القطار ممكن تكون قبل الضريبة. احجز القطار من موقع sar.hhr.sa أو تطبيقه.</p>
+ </div>
+</div>
+</section>
+
+<section class="band" id="check" style="padding-top:0">
+<div class="in">
+ <h2>قائمة التجهيز</h2>
+ <div class="prog"><s id="pbar"></s></div>
+ <p class="sub" id="pcount"></p>
+ <div class="cols" id="cks"></div>
+ <p style="margin-top:12px"><button type="button" id="reset">امسح العلامات</button></p>
+</div>
+</section>
+
+<section class="band dark" id="save">
+<div class="in">
+ <h2>نصايح تقلل المصاريف</h2>
+ <div class="cols" id="tips"></div>
+</div>
+</section>
+
+<footer class="band">
+<div class="in">الأسعار والقواعد هنا تقديرية حسب المتاح لحد ديسمبر ٢٠٢٦ وبتتغير. راجع الشروط والرسوم من المصادر الرسمية: <a href="https://visa.visitsaudi.com">visa.visitsaudi.com</a> للتأشيرة، <a href="https://www.nusuk.sa">nusuk.sa</a> للتصاريح، <a href="https://sar.hhr.sa">sar.hhr.sa</a> للقطار.</div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const ar=n=>Math.round(n).toLocaleString('ar-EG');
+const ids=['start','days','rate','flight','visa','hm','hd','share','mm','food'];
+const wd=['الأحد','الاتنين','التلات','الأربع','الخميس','الجمعة','السبت'];
+const mon=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+
+const checks=[
+ ['ورق',[
+  'باسبور صالح ٦ شهور بعد الرجوع',
+  'تأشيرة الشنجن سارية وفيها ختم دخول',
+  'التأشيرة السعودية مطبوعة + نسخة على الموبايل',
+  'تذكرة الطيران ذهاب وعودة مطبوعة',
+  'حجز الفندق مطبوع (بيتطلب أحيانًا في المطار)',
+  'لو راجل في سن التجنيد: تصريح السفر من التجنيد',
+  'صور من الباسبور والتأشيرة على الإيميل']],
+ ['فلوس واتصال',[
+  'ريال كاش للأيام الأولى (أو دولار وتغيّر هناك)',
+  'كارت بنك مفعّل للدفع بالخارج ومعروف حده',
+  'شريحة سعودية أو eSIM سياحي من المطار',
+  'تطبيقات: نسك، Visit Saudi، قطار الحرمين، كريم/أوبر، خرائط جوجل']],
+ ['شنطة',[
+  'إحرام قطعتين (أو اتنين للتغيير) وحزام',
+  'شبشب مريح + شنطة صغيرة للجزم في الحرم',
+  'صابون وشامبو من غير ريحة',
+  'جاكيت خفيف: الجو بالليل في المدينة بيبرد',
+  'أدوية شخصية + مسكن + لاصق للرجل',
+  'باور بانك وشاحن',
+  'سجادة صلاة صغيرة وكتيب أدعية']]
+];
+const tips=[
+ ['اسكن بعيد بشاتل','فنادق العزيزية والششة وكدي أرخص بكتير من المنطقة المركزية، والفرق تقريبًا ربع ساعة بالأتوبيس.'],
+ ['اقسم الغرفة','غرفة ثلاثية أو رباعية مع ناس تعرفهم بتقسم أكبر بند في الميزانية.'],
+ ['احجز بإلغاء مجاني وراقب السعر','لو السعر نزل قبل السفر الغِ واحجز تاني.'],
+ ['قارن مطارات مصر','أحيانًا الطيران من سفنكس أو برج العرب أو الصعيد أرخص بفرق كبير.'],
+ ['أتوبيس بدل القطار','سابتكو بين مكة والمدينة نص سعر القطار تقريبًا، لو مش مستعجل.'],
+ ['كل زي أهل البلد','شاورما وفول وبخاري ومطاعم البيك؛ ووجبة كبيرة واحدة في اليوم بتوفر.'],
+ ['زمزم ببلاش','اشرب ومليّ زجاجتك من الحرم بدل ما تشتري مياه.'],
+ ['ما تشتريش هدايا جنب الحرم','نفس الحاجات أرخص في الأسواق البعيدة شوية والمولات.']
+];
+
+let ck={};try{ck=JSON.parse(localStorage.getItem('umrah-ck')||'{}')}catch(e){}
+$('cks').innerHTML=checks.map(([t,l],g)=>`<div class="card"><h3>${t}</h3><ul class="ck">${l.map((x,i)=>`<li><label><input type="checkbox" id="c${g}_${i}">${x}</label></li>`).join('')}</ul></div>`).join('');
+$('tips').innerHTML=tips.map(([a,b])=>`<div class="card"><h3>${a}</h3><p style="margin:0">${b}</p></div>`).join('');
+const boxes=[...document.querySelectorAll('ul.ck input')];
+boxes.forEach(b=>b.checked=!!ck[b.id]);
+const prog=()=>{const d=boxes.filter(b=>b.checked).length;$('pbar').style.width=d/boxes.length*100+'%';$('pcount').textContent=`خلصت ${ar(d)} من ${ar(boxes.length)}`};
+$('cks').addEventListener('change',e=>{ck[e.target.id]=e.target.checked;try{localStorage.setItem('umrah-ck',JSON.stringify(ck))}catch(x){}prog()});
+$('reset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);ck={};try{localStorage.removeItem('umrah-ck')}catch(x){}prog()});
+prog();
+
+try{const s=JSON.parse(localStorage.getItem('umrah-in')||'{}');ids.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(e){}
+
+const parseD=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const fmt=d=>`${wd[d.getDay()]}<small>${ar(d.getDate())} ${mon[d.getMonth()]}</small>`;
+
+function calc(){
+ const v={};ids.forEach(i=>v[i]=$(i).value);try{localStorage.setItem('umrah-in',JSON.stringify(v))}catch(e){}
+ const N=Math.min(30,Math.max(4,+v.days||10)),nights=N-1;
+ const mN=Math.max(2,Math.round(nights*0.6)),dN=nights-mN;
+ const rate=+v.rate||13.5,sh=+v.share||1;
+ const rows=[
+  ['الطيران',(+v.flight||0)/rate],
+  ['التأشيرة',+v.visa||0],
+  ['فندق مكة',mN*(+v.hm||0)/sh],
+  ['فندق المدينة',dN*(+v.hd||0)/sh],
+  ['مواصلات',65+(+v.mm)+40+N*8],
+  ['أكل',N*(+v.food||0)],
+  ['شريحة ومتفرقات',120]
+ ];
+ const tot=rows.reduce((a,r)=>a+r[1],0),mx=Math.max(...rows.map(r=>r[1]));
+ $('tot').textContent=ar(tot*rate)+' جنيه';
+ $('totS').textContent=`حوالي ${ar(tot)} ريال للفرد، ${ar(N)} أيام`;
+ $('bars').innerHTML=rows.map(([n,x])=>`<div class="bar"><span>${n}</span><div><s style="width:${x/mx*100}%"></s></div><em>${ar(x*rate)} ج</em></div>`).join('');
+ const big=rows.slice().sort((a,b)=>b[1]-a[1])[0][0];
+ $('tip').textContent=big.startsWith('فندق')?'أكبر بند عندك الفندق: جرّب تقسم الغرفة على عدد أكبر أو تسكن في العزيزية بشاتل.':big==='الطيران'?'أكبر بند عندك الطيران: قارن المطارات المصرية التانية وجرّب يوم سفر قبل أو بعد بيوم لو تقدر.':'وزّع المصاريف: الأكل والمواصلات بيكبروا مع عدد الأيام.';
+ $('split').textContent=`${ar(mN)} ليالي في مكة و${ar(dN)} في المدينة. مكة الأول عشان تعمل العمرة وأنت لابس الإحرام من الطيارة، والمدينة في الآخر عشان ترجع من مطارها من غير مشوار جدة.`;
+ const s=parseD(v.start||'2026-12-28');
+ const plan=[];
+ for(let k=0;k<N;k++){
+  const d=new Date(s.getFullYear(),s.getMonth(),s.getDate()+k);
+  let t,c='',tag='مكة',key=false;
+  if(k===0){t='الاستعداد والسفر: اغتسل، البس الإحرام في البيت أو الطيارة، انوِ قبل الميقات لما الطاقم يعلن. من مطار جدة خد قطار الحرمين لمكة، سكّن شنطتك وانزل اعمل العمرة. تحللت؟ نام كويس.';key=true;tag='سفر + عمرة'}
+  else if(k===1){t='يوم راحة: صلّي في الحرم، اشتري الشريحة لو ما اشتريتهاش، اعرف طريق الأتوبيس أو الشاتل بين الفندق والحرم، واحجز تذكرة مكة ← المدينة.'}
+  else if(k<mN){t=k===2?'زيارة معالم مكة (غار حراء، جبل ثور، عرفات، منى، مزدلفة) في جولة رخيصة أو أوبر مع ناس، أو خليه يوم صلاة وطواف.':'طواف تطوع وصلوات في الحرم. أهدى أوقات الطواف غالبًا بعد الضحى وبعد منتصف الليل.'}
+  else if(k===mN){t='طواف الوداع (سنّة للمعتمر عند كتير من العلماء ومستحب)، وبعدها أتوبيس أو قطار للمدينة. سكّن وصلّي في المسجد النبوي.';tag='انتقال للمدينة';key=true}
+  else if(k<N-1){t=k===mN+1?'زيارة الروضة الشريفة بتصريح نسك، والسلام على النبي ﷺ وصاحبيه، والبقيع.':'زيارة مسجد قباء (صلاة فيه بأجر عمرة)، جبل أُحد ومسجد القبلتين، أو صلوات في المسجد النبوي.';tag='المدينة'}
+  else{t='يوم الرجوع: شطّب الفندق، روح مطار المدينة قبل الرحلة بـ٣ ساعات. لو تذكرتك من جدة، خد قطار الحرمين للمطار وسيب وقت كافي.';tag='الرجوع';key=true}
+  if(d.getDay()===5)c=' <span class="tag m">جمعة: روح بدري جدًا</span>';
+  plan.push(`<div class="day${key?' key':''}"><div class="d">${fmt(d)}</div><div><span class="tag">${tag}</span>${c}<p>${t}</p></div></div>`);
+ }
+ $('daysList').innerHTML=plan.join('');
+}
+ids.forEach(i=>$(i).addEventListener('input',calc));
+calc();
+}
+</script>
+</body>
+</html>
